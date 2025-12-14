@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Sam's Beginner Site</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            /* Center everything */
+            margin-top: 50px;
+        }
+
+        /* 1. Styling a simple Link */
+        a {
+            font-size: 25px;
+            color: blue;
+            text-decoration: none;
+            /* Removes the underline */
+        }
+
+        /* PSEUDO-CLASS: When mouse is over the link */
+        a:hover {
+            color: red;
+            text-decoration: underline;
+            /* Adds underline back */
+        }
+
+        /* 2. Styling a simple Button */
+        button {
+            background-color: green;
+            color: white;
+            padding: 15px 30px;
+            /* Makes button bigger */
+            font-size: 20px;
+            border: none;
+        }
+
+        /* PSEUDO-CLASS: When mouse is over the button */
+        button:hover {
+            background-color: orange;
+            cursor: pointer;
+            /* Changes mouse cursor to a hand */
+        }
+
+        /* PSEUDO-CLASS: When button is being clicked */
+        button:active {
+            background-color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome Sam!</h1>
+
+    <p>Move your mouse over the link:</p>
+    <a href="#">This is a magic link</a>
+
+    <br><br><br>
+
+    <p>Move your mouse over the button:</p>
+    <button>Hover Me!</button>
+
+</body>
+
+</html>
